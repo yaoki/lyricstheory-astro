@@ -70,3 +70,7 @@ http://www.lyricstheory.com/* https://lyricstheory.com/:splat 301
 # 「このこ」の対称形のほうが強いため畳んだ（2026-09-05、やおき裁定）。
 # 同じ音を扱う対称形のカードへ寄せている
 /elements/toshishita-no-otokonoko-cv-repetition-noko/  /elements/toshishita-no-otokonoko-aba-ko/  301
+
+# elements の slug を公式英題へ（2026-12-12、やおき指示）
+# 171『グレモンハンドル』の英題は「Soundproof Handle」（公式ブログ・配信リンク 171.lnk.to/SoundproofHandle）
+/elements/guremon-handoru-expansion-kimi/  /elements/soundproof-handle-expansion-kimi/  301
